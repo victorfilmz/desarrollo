@@ -47,6 +47,7 @@
 
       <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
         <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
         <a href="#enfoque">Enfoque</a>
         <a href="#contacto">Contacto</a>
         <a
@@ -77,37 +78,63 @@
           </div>
         </div>
 
-        <aside class="spec-sheet" aria-label="Resumen profesional">
-          <div class="spec-header">
-            <span class="spec-tag">Perfil técnico</span>
-            <span class="spec-handle">@victorfilmz</span>
+        <aside class="spec-sheet" aria-label="Resumen profesional y vista de código">
+          <div class="profile-card-head">
+            <img
+              class="profile-avatar"
+              src="https://avatars.githubusercontent.com/u/128087905?v=4"
+              alt="Foto de Victor Enriquez Nuñez Carvajal"
+              width="72"
+              height="72"
+              fetchpriority="high"
+            />
+            <div class="profile-meta">
+              <p class="profile-name">Victor Enriquez Nuñez Carvajal</p>
+              <p class="profile-role">Full Stack Developer · Boca Chica, RD</p>
+              <a
+                class="profile-handle"
+                href="https://github.com/victorfilmz"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @victorfilmz
+              </a>
+            </div>
           </div>
-          <dl class="spec-list">
-            <div class="spec-row">
-              <dt>Desarrollador</dt>
-              <dd>Victor Enriquez Nuñez Carvajal</dd>
+
+          <div class="code-stage" aria-label="Animación de código en TypeScript">
+            <div class="code-toolbar">
+              <div class="code-tabs" role="tablist" aria-label="Ejemplos de código">
+                <button
+                  type="button"
+                  class="code-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-snippet="dgii"
+                >
+                  facturacion-dgii.ts
+                </button>
+                <button
+                  type="button"
+                  class="code-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-snippet="pos"
+                >
+                  pos-caja.ts
+                </button>
+              </div>
+              <button
+                type="button"
+                id="code-pause-btn"
+                class="code-control"
+                aria-pressed="false"
+              >
+                Pausar
+              </button>
             </div>
-            <div class="spec-row">
-              <dt>Ubicación</dt>
-              <dd>República Dominicana (remoto y presencial)</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Especialidad</dt>
-              <dd>Sistemas POS, e-CF DGII y aplicaciones web</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Stack principal</dt>
-              <dd class="mono-text">TypeScript · React · Next.js · Node.js · .NET · SQL</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Contacto directo</dt>
-              <dd>
-                <a href="https://wa.me/18293407096" target="_blank" rel="noopener noreferrer">
-                  WhatsApp 829-340-7096
-                </a>
-              </dd>
-            </div>
-          </dl>
+            <pre class="code-viewport"><code id="animated-code"></code><span class="code-cursor" aria-hidden="true"></span></pre>
+          </div>
         </aside>
       </div>
     </section>
@@ -194,6 +221,90 @@
               </ul>
             </div>
           </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section projects-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Proyectos en GitHub</p>
+          <h2>Trabajo reciente publicado</h2>
+          <p class="section-intro">
+            Repositorios reales de soluciones web, catálogos comerciales y sistemas de gestión disponibles en mi perfil de GitHub.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal-item">
+            <div class="project-top">
+              <span class="project-lang">JavaScript</span>
+              <span class="project-tag">Demo en vivo</span>
+            </div>
+            <h3>JellyciousDessert</h3>
+            <p>Catálogo web interactivo de ventas para Jellycious Dessert con pedidos directos a WhatsApp.</p>
+            <div class="project-links">
+              <a href="https://victorfilmz.github.io/JellyciousDessert/" target="_blank" rel="noopener noreferrer">Ver demo</a>
+              <a href="https://github.com/victorfilmz/JellyciousDessert" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal-item">
+            <div class="project-top">
+              <span class="project-lang">TypeScript</span>
+              <span class="project-tag">Demo en vivo</span>
+            </div>
+            <h3>denisbautista</h3>
+            <p>Aplicación web desarrollada en TypeScript y desplegada en producción en Vercel.</p>
+            <div class="project-links">
+              <a href="https://denisbautista.vercel.app" target="_blank" rel="noopener noreferrer">Ver demo</a>
+              <a href="https://github.com/victorfilmz/denisbautista" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal-item">
+            <div class="project-top">
+              <span class="project-lang">JavaScript</span>
+            </div>
+            <h3>TurnoBarbershop</h3>
+            <p>Sistema web orientado a la organización y reserva de turnos para barberías.</p>
+            <div class="project-links">
+              <a href="https://github.com/victorfilmz/TurnoBarbershop" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal-item">
+            <div class="project-top">
+              <span class="project-lang">JavaScript</span>
+            </div>
+            <h3>LexiaLegal</h3>
+            <p>Plataforma web desarrollada en JavaScript para gestión y presencia de servicios legales.</p>
+            <div class="project-links">
+              <a href="https://github.com/victorfilmz/LexiaLegal" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal-item">
+            <div class="project-top">
+              <span class="project-lang">HTML</span>
+            </div>
+            <h3>CatalogoFood</h3>
+            <p>Catálogo digital web pensado para negocios de comida con navegación directa desde móvil.</p>
+            <div class="project-links">
+              <a href="https://github.com/victorfilmz/CatalogoFood" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal-item">
+            <div class="project-top">
+              <span class="project-lang">JavaScript</span>
+            </div>
+            <h3>DominoLatino.es</h3>
+            <p>Proyecto web interactivo en JavaScript enfocado en experiencia de juego y lógica en cliente.</p>
+            <div class="project-links">
+              <a href="https://github.com/victorfilmz/DominoLatino.es" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
